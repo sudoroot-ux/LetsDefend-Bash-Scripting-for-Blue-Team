@@ -1,5 +1,7 @@
 # Bash Scripting for Blue Team
 
+> **Portfolio consolidation:** The maintained technical analysis is now available in the [Blue Team Portfolio](https://github.com/sudoroot-ux/blue-team-portfolio/tree/main/security-automation/bash-blue-team). This repository preserves the original illustrated report and its history.
+
 **Independent LetsDefend learning portfolio · Kadir Oruç**
 
 Defensive automation and Linux auditing. This repository documents an authorised training exercise, not a production incident or professional engagement.
